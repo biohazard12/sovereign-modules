@@ -1,5 +1,12 @@
 {
   "format": 1,
   "updated": "2026-12-08",
-  "revocations": []
+  "revocations": [
+    {
+      "id": "sovereign-core",
+      "version_code": 1,
+      "reason": "TEST REVOCATION - proof run only, not a real pull.",
+      "date": "2026-12-08"
+    }
+  ]
 }
